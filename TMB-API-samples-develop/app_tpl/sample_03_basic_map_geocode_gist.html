@@ -60,8 +60,8 @@ include "ganalytics.html"
         params: {
             'LAYERS': 'TMB:XARXA_METRO',
             'FORMAT': 'image/png8',
-            'app_key': write_your_app_key_here,
-            'app_id': write_your_app_id_here
+            'app_key': process.env.VITE_TMB_APP_KEY,
+            'app_id': process.env.VITE_TMB_APP_ID
         },
         url: 'https://api.tmb.cat/v1/maps/wms'
     });
@@ -90,8 +90,8 @@ include "ganalytics.html"
      */
     var getDataFeatures = function(callback) {
         var url = 'https://api.tmb.cat/v1/maps/wfs?' +
-                'app_key=' + write_your_app_key_here +
-                '&app_id=' + write_your_app_id_here +
+                'app_key=' + process.env.VITE_TMB_APP_KEY +
+                '&app_id=' + process.env.VITE_TMB_APP_ID +
                 '&service=WFS&version=1.1.0&request=GetFeature' +
                 '&sortBy=CODI_LINIA' +
                 '&typename=TMB:LINIES_METRO' +

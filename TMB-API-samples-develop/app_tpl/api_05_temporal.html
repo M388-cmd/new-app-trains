@@ -63,8 +63,8 @@
             var getBusLinies = function() {
 
                 var url = 'https://api.tmb.cat/v1/transit/linies/bus?' +
-                        'app_key=' + write_your_app_key_here +
-                        '&app_id=' + write_your_app_id_here +
+                        'app_key=' + process.env.VITE_TMB_APP_KEY +
+                        '&app_id=' + process.env.VITE_TMB_APP_ID +
                         '&propertyName=CODI_LINIA&sortBy=CODI_LINIA';
 
                 var getLiniesRequest = new XMLHttpRequest();
@@ -131,8 +131,8 @@
                     day.add(1, 'd');
                     var url = 'https://api.tmb.cat/v1/transit/linies/bus/' + linia +
                             '/parades/' + day.format('DD-MM-YYYY') +
-                            '?app_key=' + write_your_app_key_here +
-                            '&app_id=' + write_your_app_id_here;
+                            '?app_key=' + process.env.VITE_TMB_APP_KEY +
+                            '&app_id=' + process.env.VITE_TMB_APP_ID;
 
                     getFeaturesRequest.open('GET', url, true);
                     getFeaturesRequest.send();

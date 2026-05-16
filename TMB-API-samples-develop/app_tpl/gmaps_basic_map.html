@@ -70,8 +70,8 @@
 
                     //base WMS URL
                     var url = "https://api.tmb.cat/v1/maps/wms?";
-                    url += '&app_key=' + write_your_app_key_here;
-                    url += '&app_id=' + write_your_app_id_here;
+                    url += '&app_key=' + process.env.VITE_TMB_APP_KEY;
+                    url += '&app_id=' + process.env.VITE_TMB_APP_ID;
                     url += "&REQUEST=GetMap"; //WMS operation
                     url += "&SERVICE=WMS";    //WMS service
                     url += "&VERSION=1.1.1";  //WMS version

@@ -61,8 +61,8 @@
                                         'LAYERS': 'TMB:CARTO_SOFT',
                                         'FORMAT': 'image/png8',
                                         'srs': 'EPSG:3857',
-                                        'app_key': write_your_app_key_here,
-                                        'app_id': write_your_app_id_here
+                                        'app_key': process.env.VITE_TMB_APP_KEY,
+                                        'app_id': process.env.VITE_TMB_APP_ID
                                     },
                                     url: 'https://api.tmb.cat/v1/maps/gwc/wms'
                                 })
@@ -91,8 +91,8 @@
                                         'LAYERS': 'TMB:XARXA_METRO',
                                         'FORMAT': 'image/png8',
                                         'TRANSPARENT': true,
-                                        'app_id': write_your_app_id_here,
-                                        'app_key': write_your_app_key_here
+                                        'app_id': process.env.VITE_TMB_APP_ID,
+                                        'app_key': process.env.VITE_TMB_APP_KEY
                                     },
                                     url: 'https://api.tmb.cat/v1/maps/wms'
                                 })

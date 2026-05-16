@@ -1,0 +1,857 @@
+[
+  {
+    "id": 903,
+    "name": "Aeroport T2",
+    "line": "L9S"
+  },
+  {
+    "id": 910,
+    "name": "Mercabarna",
+    "line": "L9S"
+  },
+  {
+    "id": 918,
+    "name": "Zona Universitària",
+    "line": "L9S"
+  },
+  {
+    "id": 932,
+    "name": "Onze de Setembre",
+    "line": "L9N"
+  },
+  {
+    "id": 932,
+    "name": "Onze de Setembre",
+    "line": "L10N"
+  },
+  {
+    "id": 933,
+    "name": "Bon Pastor",
+    "line": "L10N"
+  },
+  {
+    "id": 958,
+    "name": "Ciutat de la Justícia",
+    "line": "L10S"
+  },
+  {
+    "id": 527,
+    "name": "Congrés",
+    "line": "L5"
+  },
+  {
+    "id": 1140,
+    "name": "Can Cuiàs",
+    "line": "L11"
+  },
+  {
+    "id": 9902,
+    "name": "Parc de Montjuïc",
+    "line": "FM"
+  },
+  {
+    "id": 332,
+    "name": "Penitents",
+    "line": "L3"
+  },
+  {
+    "id": 115,
+    "name": "Can Serra",
+    "line": "L1"
+  },
+  {
+    "id": 419,
+    "name": "Llacuna",
+    "line": "L4"
+  },
+  {
+    "id": 221,
+    "name": "La Pau",
+    "line": "L2"
+  },
+  {
+    "id": 320,
+    "name": "Tarragona",
+    "line": "L3"
+  },
+  {
+    "id": 414,
+    "name": "Besòs",
+    "line": "L4"
+  },
+  {
+    "id": 413,
+    "name": "La Pau",
+    "line": "L4"
+  },
+  {
+    "id": 123,
+    "name": "Rocafort",
+    "line": "L1"
+  },
+  {
+    "id": 128,
+    "name": "Arc de Triomf",
+    "line": "L1"
+  },
+  {
+    "id": 951,
+    "name": "ZAL | Riu Vell",
+    "line": "L10S"
+  },
+  {
+    "id": 509,
+    "name": "Cornellà Centre",
+    "line": "L5"
+  },
+  {
+    "id": 520,
+    "name": "Hospital Clínic",
+    "line": "L5"
+  },
+  {
+    "id": 532,
+    "name": "El Carmel",
+    "line": "L5"
+  },
+  {
+    "id": 901,
+    "name": "Aeroport T1",
+    "line": "L9S"
+  },
+  {
+    "id": 930,
+    "name": "La Sagrera",
+    "line": "L10N"
+  },
+  {
+    "id": 904,
+    "name": "Mas Blau",
+    "line": "L9S"
+  },
+  {
+    "id": 905,
+    "name": "Parc Nou",
+    "line": "L9S"
+  },
+  {
+    "id": 907,
+    "name": "El Prat Estació",
+    "line": "L9S"
+  },
+  {
+    "id": 909,
+    "name": "Les Moreres",
+    "line": "L9S"
+  },
+  {
+    "id": 911,
+    "name": "Parc Logístic",
+    "line": "L9S"
+  },
+  {
+    "id": 912,
+    "name": "Fira",
+    "line": "L9S"
+  },
+  {
+    "id": 913,
+    "name": "Europa | Fira",
+    "line": "L9S"
+  },
+  {
+    "id": 914,
+    "name": "Can Tries | Gornal",
+    "line": "L9S"
+  },
+  {
+    "id": 915,
+    "name": "Torrassa",
+    "line": "L9S"
+  },
+  {
+    "id": 916,
+    "name": "Collblanc",
+    "line": "L9S"
+  },
+  {
+    "id": 945,
+    "name": "Can Zam",
+    "line": "L9N"
+  },
+  {
+    "id": 944,
+    "name": "Singuerlín",
+    "line": "L9N"
+  },
+  {
+    "id": 933,
+    "name": "Bon Pastor",
+    "line": "L9N"
+  },
+  {
+    "id": 941,
+    "name": "Santa Rosa",
+    "line": "L9N"
+  },
+  {
+    "id": 930,
+    "name": "La Sagrera",
+    "line": "L9N"
+  },
+  {
+    "id": 942,
+    "name": "Fondo",
+    "line": "L9N"
+  },
+  {
+    "id": 943,
+    "name": "Església Major",
+    "line": "L9N"
+  },
+  {
+    "id": 953,
+    "name": "Port Comercial | La Factoria",
+    "line": "L10S"
+  },
+  {
+    "id": 954,
+    "name": "Zona Franca",
+    "line": "L10S"
+  },
+  {
+    "id": 934,
+    "name": "Llefià",
+    "line": "L10N"
+  },
+  {
+    "id": 935,
+    "name": "La Salut",
+    "line": "L10N"
+  },
+  {
+    "id": 936,
+    "name": "Gorg",
+    "line": "L10N"
+  },
+  {
+    "id": 956,
+    "name": "Foc",
+    "line": "L10S"
+  },
+  {
+    "id": 957,
+    "name": "Foneria",
+    "line": "L10S"
+  },
+  {
+    "id": 959,
+    "name": "Provençana",
+    "line": "L10S"
+  },
+  {
+    "id": 914,
+    "name": "Can Tries | Gornal",
+    "line": "L10S"
+  },
+  {
+    "id": 915,
+    "name": "Torrassa",
+    "line": "L10S"
+  },
+  {
+    "id": 916,
+    "name": "Collblanc",
+    "line": "L10S"
+  },
+  {
+    "id": 555,
+    "name": "Ernest Lluch",
+    "line": "L5"
+  },
+  {
+    "id": 1138,
+    "name": "Torre Baró | Vallbona",
+    "line": "L11"
+  },
+  {
+    "id": 425,
+    "name": "Passeig de Gràcia",
+    "line": "L4"
+  },
+  {
+    "id": 431,
+    "name": "Maragall",
+    "line": "L4"
+  },
+  {
+    "id": 316,
+    "name": "Maria Cristina",
+    "line": "L3"
+  },
+  {
+    "id": 317,
+    "name": "Les Corts",
+    "line": "L3"
+  },
+  {
+    "id": 136,
+    "name": "Torras i Bages",
+    "line": "L1"
+  },
+  {
+    "id": 121,
+    "name": "Hostafrancs",
+    "line": "L1"
+  },
+  {
+    "id": 9901,
+    "name": "Paral·lel",
+    "line": "FM"
+  },
+  {
+    "id": 314,
+    "name": "Zona Universitària",
+    "line": "L3"
+  },
+  {
+    "id": 319,
+    "name": "Sants Estació",
+    "line": "L3"
+  },
+  {
+    "id": 321,
+    "name": "Espanya",
+    "line": "L3"
+  },
+  {
+    "id": 335,
+    "name": "Mundet",
+    "line": "L3"
+  },
+  {
+    "id": 337,
+    "name": "Canyelles",
+    "line": "L3"
+  },
+  {
+    "id": 339,
+    "name": "Trinitat Nova",
+    "line": "L3"
+  },
+  {
+    "id": 322,
+    "name": "Poble Sec",
+    "line": "L3"
+  },
+  {
+    "id": 325,
+    "name": "Liceu",
+    "line": "L3"
+  },
+  {
+    "id": 940,
+    "name": "Can Peixauet",
+    "line": "L9N"
+  },
+  {
+    "id": 323,
+    "name": "Paral·lel",
+    "line": "L3"
+  },
+  {
+    "id": 112,
+    "name": "Bellvitge",
+    "line": "L1"
+  },
+  {
+    "id": 116,
+    "name": "Florida",
+    "line": "L1"
+  },
+  {
+    "id": 118,
+    "name": "Santa Eulàlia",
+    "line": "L1"
+  },
+  {
+    "id": 124,
+    "name": "Urgell",
+    "line": "L1"
+  },
+  {
+    "id": 122,
+    "name": "Espanya",
+    "line": "L1"
+  },
+  {
+    "id": 127,
+    "name": "Urquinaona",
+    "line": "L1"
+  },
+  {
+    "id": 130,
+    "name": "Glòries",
+    "line": "L1"
+  },
+  {
+    "id": 134,
+    "name": "Fabra i Puig",
+    "line": "L1"
+  },
+  {
+    "id": 416,
+    "name": "El Maresme | Fòrum",
+    "line": "L4"
+  },
+  {
+    "id": 422,
+    "name": "Barceloneta",
+    "line": "L4"
+  },
+  {
+    "id": 426,
+    "name": "Girona",
+    "line": "L4"
+  },
+  {
+    "id": 428,
+    "name": "Joanic",
+    "line": "L4"
+  },
+  {
+    "id": 418,
+    "name": "Poblenou",
+    "line": "L4"
+  },
+  {
+    "id": 427,
+    "name": "Verdaguer",
+    "line": "L4"
+  },
+  {
+    "id": 214,
+    "name": "Tetuan",
+    "line": "L2"
+  },
+  {
+    "id": 215,
+    "name": "Monumental",
+    "line": "L2"
+  },
+  {
+    "id": 218,
+    "name": "Clot",
+    "line": "L2"
+  },
+  {
+    "id": 220,
+    "name": "Sant Martí",
+    "line": "L2"
+  },
+  {
+    "id": 225,
+    "name": "Gorg",
+    "line": "L2"
+  },
+  {
+    "id": 1137,
+    "name": "Casa de l'Aigua",
+    "line": "L11"
+  },
+  {
+    "id": 131,
+    "name": "Clot",
+    "line": "L1"
+  },
+  {
+    "id": 139,
+    "name": "Santa Coloma",
+    "line": "L1"
+  },
+  {
+    "id": 216,
+    "name": "Sagrada Família",
+    "line": "L2"
+  },
+  {
+    "id": 1136,
+    "name": "Trinitat Nova",
+    "line": "L11"
+  },
+  {
+    "id": 326,
+    "name": "Catalunya",
+    "line": "L3"
+  },
+  {
+    "id": 324,
+    "name": "Drassanes",
+    "line": "L3"
+  },
+  {
+    "id": 329,
+    "name": "Fontana",
+    "line": "L3"
+  },
+  {
+    "id": 331,
+    "name": "Vallcarca",
+    "line": "L3"
+  },
+  {
+    "id": 111,
+    "name": "Hospital de Bellvitge",
+    "line": "L1"
+  },
+  {
+    "id": 114,
+    "name": "Rambla Just Oliveras",
+    "line": "L1"
+  },
+  {
+    "id": 117,
+    "name": "Torrassa",
+    "line": "L1"
+  },
+  {
+    "id": 125,
+    "name": "Universitat",
+    "line": "L1"
+  },
+  {
+    "id": 129,
+    "name": "Marina",
+    "line": "L1"
+  },
+  {
+    "id": 133,
+    "name": "La Sagrera",
+    "line": "L1"
+  },
+  {
+    "id": 138,
+    "name": "Baró de Viver",
+    "line": "L1"
+  },
+  {
+    "id": 417,
+    "name": "Selva de Mar",
+    "line": "L4"
+  },
+  {
+    "id": 420,
+    "name": "Bogatell",
+    "line": "L4"
+  },
+  {
+    "id": 423,
+    "name": "Jaume I",
+    "line": "L4"
+  },
+  {
+    "id": 424,
+    "name": "Urquinaona",
+    "line": "L4"
+  },
+  {
+    "id": 429,
+    "name": "Alfons X",
+    "line": "L4"
+  },
+  {
+    "id": 227,
+    "name": "Badalona Pompeu Fabra",
+    "line": "L2"
+  },
+  {
+    "id": 432,
+    "name": "Llucmajor",
+    "line": "L4"
+  },
+  {
+    "id": 434,
+    "name": "Trinitat Nova",
+    "line": "L4"
+  },
+  {
+    "id": 213,
+    "name": "Passeig de Gràcia",
+    "line": "L2"
+  },
+  {
+    "id": 217,
+    "name": "Encants",
+    "line": "L2"
+  },
+  {
+    "id": 224,
+    "name": "Sant Roc",
+    "line": "L2"
+  },
+  {
+    "id": 226,
+    "name": "Pep Ventura",
+    "line": "L2"
+  },
+  {
+    "id": 330,
+    "name": "Lesseps",
+    "line": "L3"
+  },
+  {
+    "id": 415,
+    "name": "Besòs Mar",
+    "line": "L4"
+  },
+  {
+    "id": 120,
+    "name": "Plaça de Sants",
+    "line": "L1"
+  },
+  {
+    "id": 1139,
+    "name": "Ciutat Meridiana",
+    "line": "L11"
+  },
+  {
+    "id": 334,
+    "name": "Montbau",
+    "line": "L3"
+  },
+  {
+    "id": 119,
+    "name": "Mercat Nou",
+    "line": "L1"
+  },
+  {
+    "id": 211,
+    "name": "Sant Antoni",
+    "line": "L2"
+  },
+  {
+    "id": 315,
+    "name": "Palau Reial",
+    "line": "L3"
+  },
+  {
+    "id": 433,
+    "name": "Via Júlia",
+    "line": "L4"
+  },
+  {
+    "id": 336,
+    "name": "Valldaura",
+    "line": "L3"
+  },
+  {
+    "id": 140,
+    "name": "Fondo",
+    "line": "L1"
+  },
+  {
+    "id": 421,
+    "name": "Ciutadella | Vila Olímpica",
+    "line": "L4"
+  },
+  {
+    "id": 318,
+    "name": "Plaça del Centre",
+    "line": "L3"
+  },
+  {
+    "id": 327,
+    "name": "Passeig de Gràcia",
+    "line": "L3"
+  },
+  {
+    "id": 113,
+    "name": "Av. Carrilet",
+    "line": "L1"
+  },
+  {
+    "id": 137,
+    "name": "Trinitat Vella",
+    "line": "L1"
+  },
+  {
+    "id": 212,
+    "name": "Universitat",
+    "line": "L2"
+  },
+  {
+    "id": 338,
+    "name": "Roquetes",
+    "line": "L3"
+  },
+  {
+    "id": 135,
+    "name": "Sant Andreu",
+    "line": "L1"
+  },
+  {
+    "id": 219,
+    "name": "Bac de Roda",
+    "line": "L2"
+  },
+  {
+    "id": 430,
+    "name": "Guinardó | Hospital de Sant Pau",
+    "line": "L4"
+  },
+  {
+    "id": 223,
+    "name": "Artigues | Sant Adrià",
+    "line": "L2"
+  },
+  {
+    "id": 906,
+    "name": "Cèntric",
+    "line": "L9S"
+  },
+  {
+    "id": 132,
+    "name": "Navas",
+    "line": "L1"
+  },
+  {
+    "id": 222,
+    "name": "Verneda",
+    "line": "L2"
+  },
+  {
+    "id": 333,
+    "name": "Vall d'Hebron",
+    "line": "L3"
+  },
+  {
+    "id": 126,
+    "name": "Catalunya",
+    "line": "L1"
+  },
+  {
+    "id": 328,
+    "name": "Diagonal",
+    "line": "L3"
+  },
+  {
+    "id": 210,
+    "name": "Paral·lel",
+    "line": "L2"
+  },
+  {
+    "id": 952,
+    "name": "Ecoparc",
+    "line": "L10S"
+  },
+  {
+    "id": 510,
+    "name": "Gavarra",
+    "line": "L5"
+  },
+  {
+    "id": 511,
+    "name": "Sant Ildefons",
+    "line": "L5"
+  },
+  {
+    "id": 512,
+    "name": "Can Boixeres",
+    "line": "L5"
+  },
+  {
+    "id": 513,
+    "name": "Can Vidalet",
+    "line": "L5"
+  },
+  {
+    "id": 514,
+    "name": "Pubilla Cases",
+    "line": "L5"
+  },
+  {
+    "id": 515,
+    "name": "Collblanc",
+    "line": "L5"
+  },
+  {
+    "id": 516,
+    "name": "Badal",
+    "line": "L5"
+  },
+  {
+    "id": 517,
+    "name": "Plaça de Sants",
+    "line": "L5"
+  },
+  {
+    "id": 518,
+    "name": "Sants Estació",
+    "line": "L5"
+  },
+  {
+    "id": 519,
+    "name": "Entença",
+    "line": "L5"
+  },
+  {
+    "id": 521,
+    "name": "Diagonal",
+    "line": "L5"
+  },
+  {
+    "id": 522,
+    "name": "Verdaguer",
+    "line": "L5"
+  },
+  {
+    "id": 523,
+    "name": "Sagrada Família",
+    "line": "L5"
+  },
+  {
+    "id": 524,
+    "name": "Sant Pau | Dos de Maig",
+    "line": "L5"
+  },
+  {
+    "id": 525,
+    "name": "Camp de l'Arpa",
+    "line": "L5"
+  },
+  {
+    "id": 526,
+    "name": "La Sagrera",
+    "line": "L5"
+  },
+  {
+    "id": 528,
+    "name": "Maragall",
+    "line": "L5"
+  },
+  {
+    "id": 529,
+    "name": "Virrei Amat",
+    "line": "L5"
+  },
+  {
+    "id": 530,
+    "name": "Vilapicina",
+    "line": "L5"
+  },
+  {
+    "id": 531,
+    "name": "Horta",
+    "line": "L5"
+  },
+  {
+    "id": 533,
+    "name": "El Coll | La Teixonera",
+    "line": "L5"
+  },
+  {
+    "id": 534,
+    "name": "Vall d'Hebron",
+    "line": "L5"
+  }
+]

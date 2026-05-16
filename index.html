@@ -4,30 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Google AI Studio App</title>
-    <script>
-      // Suppress Vite WebSocket connection errors
-      const suppressWebSocketError = function(event) {
-        const errorMsg = event.reason && event.reason.message ? event.reason.message : event.message;
-        const reasonStr = event.reason ? String(event.reason) : String(event);
-        if (
-          (errorMsg && typeof errorMsg === 'string' && errorMsg.includes('WebSocket')) ||
-          (reasonStr && typeof reasonStr === 'string' && reasonStr.includes('WebSocket')) ||
-          (event.reason && event.reason.name === 'Error' && event.reason.message.includes('WebSocket'))
-        ) {
-          event.preventDefault();
-        }
-      };
-      window.addEventListener('error', suppressWebSocketError);
-      window.addEventListener('unhandledrejection', suppressWebSocketError);
-
-      const originalConsoleError = console.error;
-      console.error = function(...args) {
-        if (args.length > 0 && typeof args[0] === 'string' && args[0].includes('[vite] failed to connect to websocket')) {
-          return; // Ignore
-        }
-        originalConsoleError.apply(console, args);
-      };
-    </script>
   </head>
   <body>
     <div id="root"></div>

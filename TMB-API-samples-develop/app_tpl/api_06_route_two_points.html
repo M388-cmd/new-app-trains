@@ -59,8 +59,8 @@
                             'LAYERS': 'TMB:CARTO_SOFT',
                             'FORMAT': 'image/png8',
                             'srs': 'EPSG:3857',
-                            'app_key': write_your_app_key_here,
-                            'app_id': write_your_app_id_here
+                            'app_key': process.env.VITE_TMB_APP_KEY,
+                            'app_id': process.env.VITE_TMB_APP_ID
                         },
                         url: 'https://api.tmb.cat/v1/maps/gwc/wms'
                     })
@@ -151,8 +151,8 @@
                     var start = markers.getFeatureById('start');
                     var stop = markers.getFeatureById('stop');
 
-                    var url = api + 'app_key=' + write_your_app_key_here +
-                                    '&app_id=' + write_your_app_id_here;
+                    var url = api + 'app_key=' + process.env.VITE_TMB_APP_KEY +
+                                    '&app_id=' + process.env.VITE_TMB_APP_ID;
 
                     var fromPlace = start.getGeometry().clone().transform('EPSG:3857', 'EPSG:4326').getCoordinates();
                     var toPlace = stop.getGeometry().clone().transform('EPSG:3857', 'EPSG:4326').getCoordinates();

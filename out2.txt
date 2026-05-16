@@ -1,0 +1,1692 @@
+[
+  {
+    "codi": 115,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 115,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 123,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 123,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 128,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 128,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 136,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 136,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 121,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 121,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 112,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 112,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 116,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 116,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 118,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 118,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 124,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 124,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 122,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 122,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 127,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 127,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 130,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 130,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 134,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 134,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 131,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 131,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 139,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 139,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 111,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 111,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 114,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 114,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 117,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 117,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 125,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 125,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 129,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 129,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 133,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 133,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 138,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 138,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 120,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 120,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 119,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 119,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 140,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 140,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 113,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 113,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 137,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 137,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 135,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 135,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 132,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 132,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 126,
+    "linia": "L1",
+    "desti": "Fondo"
+  },
+  {
+    "codi": 126,
+    "linia": "L1",
+    "desti": "Hospital de Bellvitge"
+  },
+  {
+    "codi": 221,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 221,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 214,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 214,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 215,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 215,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 218,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 218,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 220,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 220,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 225,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 225,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 216,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 216,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 227,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 227,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 213,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 213,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 217,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 217,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 224,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 224,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 226,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 226,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 211,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 211,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 212,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 212,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 219,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 219,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 223,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 223,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 222,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 222,
+    "linia": "L2",
+    "desti": "Paral·lel"
+  },
+  {
+    "codi": 210,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 210,
+    "linia": "L2",
+    "desti": "Badalona Pompeu Fabra"
+  },
+  {
+    "codi": 332,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 332,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 320,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 320,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 316,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 316,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 317,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 317,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 314,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 314,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 319,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 319,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 321,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 321,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 335,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 335,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 337,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 337,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 339,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 339,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 322,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 322,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 325,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 325,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 323,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 323,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 326,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 326,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 324,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 324,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 329,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 329,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 331,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 331,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 330,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 330,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 334,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 334,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 315,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 315,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 336,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 336,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 318,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 318,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 327,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 327,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 338,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 338,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 333,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 333,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 328,
+    "linia": "L3",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 328,
+    "linia": "L3",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 419,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 419,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 414,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 414,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 413,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 413,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 425,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 425,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 431,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 431,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 416,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 416,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 422,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 422,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 426,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 426,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 428,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 428,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 418,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 418,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 427,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 427,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 417,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 417,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 420,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 420,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 423,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 423,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 424,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 424,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 429,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 429,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 432,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 432,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 434,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 434,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 415,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 415,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 433,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 433,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 421,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 421,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 430,
+    "linia": "L4",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 430,
+    "linia": "L4",
+    "desti": "La Pau"
+  },
+  {
+    "codi": 527,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 527,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 509,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 509,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 520,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 520,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 532,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 532,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 555,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 555,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 510,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 510,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 511,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 511,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 512,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 512,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 513,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 513,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 514,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 514,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 515,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 515,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 516,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 516,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 517,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 517,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 518,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 518,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 519,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 519,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 521,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 521,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 522,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 522,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 523,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 523,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 524,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 524,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 525,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 525,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 526,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 526,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 528,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 528,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 529,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 529,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 530,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 530,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 531,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 531,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 533,
+    "linia": "L5",
+    "desti": "Vall d'Hebron"
+  },
+  {
+    "codi": 533,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 534,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 534,
+    "linia": "L5",
+    "desti": "Cornellà Centre"
+  },
+  {
+    "codi": 1140,
+    "linia": "L11",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 1140,
+    "linia": "L11",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 1138,
+    "linia": "L11",
+    "desti": "Can Cuiàs"
+  },
+  {
+    "codi": 1138,
+    "linia": "L11",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 1137,
+    "linia": "L11",
+    "desti": "Can Cuiàs"
+  },
+  {
+    "codi": 1137,
+    "linia": "L11",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 1136,
+    "linia": "L11",
+    "desti": "Can Cuiàs"
+  },
+  {
+    "codi": 1136,
+    "linia": "L11",
+    "desti": "Can Cuiàs"
+  },
+  {
+    "codi": 1139,
+    "linia": "L11",
+    "desti": "Can Cuiàs"
+  },
+  {
+    "codi": 1139,
+    "linia": "L11",
+    "desti": "Trinitat Nova"
+  },
+  {
+    "codi": 903,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 903,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 910,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 910,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 918,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 918,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 901,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 901,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 904,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 904,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 905,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 905,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 907,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 907,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 909,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 909,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 911,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 911,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 912,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 912,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 913,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 913,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 914,
+    "linia": "L9S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 914,
+    "linia": "L9S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 915,
+    "linia": "L9S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 915,
+    "linia": "L9S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 916,
+    "linia": "L9S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 916,
+    "linia": "L9S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 906,
+    "linia": "L9S",
+    "desti": "Zona Universitària"
+  },
+  {
+    "codi": 906,
+    "linia": "L9S",
+    "desti": "Aeroport T1"
+  },
+  {
+    "codi": 932,
+    "linia": "L9N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 932,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 945,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 945,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 944,
+    "linia": "L9N",
+    "desti": "Can Zam"
+  },
+  {
+    "codi": 944,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 933,
+    "linia": "L9N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 933,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 941,
+    "linia": "L9N",
+    "desti": "Can Zam"
+  },
+  {
+    "codi": 941,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 930,
+    "linia": "L9N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 930,
+    "linia": "L9N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 942,
+    "linia": "L9N",
+    "desti": "Can Zam"
+  },
+  {
+    "codi": 942,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 943,
+    "linia": "L9N",
+    "desti": "Can Zam"
+  },
+  {
+    "codi": 943,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 940,
+    "linia": "L9N",
+    "desti": "Can Zam"
+  },
+  {
+    "codi": 940,
+    "linia": "L9N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 958,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 958,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 951,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 951,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 953,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 953,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 954,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 954,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 956,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 956,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 957,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 957,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 959,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 959,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 914,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 914,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 915,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 915,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 916,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 916,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 952,
+    "linia": "L10S",
+    "desti": "Collblanc"
+  },
+  {
+    "codi": 952,
+    "linia": "L10S",
+    "desti": "ZAL | Riu Vell"
+  },
+  {
+    "codi": 932,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 932,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 933,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 933,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 930,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 930,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 934,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 934,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 935,
+    "linia": "L10N",
+    "desti": "Gorg"
+  },
+  {
+    "codi": 935,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 936,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  },
+  {
+    "codi": 936,
+    "linia": "L10N",
+    "desti": "La Sagrera"
+  }
+]
